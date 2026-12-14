@@ -1,0 +1,3 @@
+{
+  "reply": "Traffic is steady at roughly 118 req/s, led by checkout. Errors are drifting up slightly over the window and are worth a look; latency is flat."
+}

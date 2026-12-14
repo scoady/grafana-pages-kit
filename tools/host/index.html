@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Grafana Pages · local host</title>
+  <link rel="stylesheet" href="/host/host.css">
+</head>
+<body>
+  <header class="bar">
+    <strong class="brand">Pages <span>local</span></strong>
+    <label>Page <select id="page"></select></label>
+    <label>Theme <select id="theme"><option value="dark">Dark</option><option value="light">Light</option></select></label>
+    <label>Range <select id="range">
+      <option value="now-15m">Last 15 minutes</option><option value="now-1h" selected>Last 1 hour</option>
+      <option value="now-6h">Last 6 hours</option><option value="now-24h">Last 24 hours</option>
+      <option value="now-7d">Last 7 days</option><option value="now-30d">Last 30 days</option>
+    </select></label>
+    <label>Data <select id="mode"><option value="fixtures">Fixtures</option><option value="live">Live (Grafana)</option></select></label>
+    <label>Width <select id="width"><option value="">Fill</option><option value="1440">1440</option><option value="1024">1024</option><option value="768">768</option><option value="390">390</option></select></label>
+    <button id="refresh" type="button" title="Send refresh, as Grafana's refresh button does">Refresh</button>
+    <button id="reload" type="button" title="Reload the page frame">Reload</button>
+    <button id="pack" type="button" title="Write dist/&lt;page&gt;.page.json for Import page in Grafana">Export .page.json</button>
+    <span id="status" class="status"></span>
+    <button id="toggle" type="button" class="right" title="Show or hide the inspector">Inspector</button>
+  </header>
+  <main class="main">
+    <section class="stage" id="stage">
+      <div class="frame-wrap" id="frameWrap"></div>
+      <pre class="overlay" id="overlay" hidden></pre>
+    </section>
+    <aside class="inspector" id="inspector">
+      <nav class="tabs">
+        <button type="button" data-tab="log" class="on">Bridge</button>
+        <button type="button" data-tab="tools">Tools</button>
+        <button type="button" data-tab="state">URL state</button>
+        <button type="button" data-tab="info">Host</button>
+      </nav>
+      <div class="pane" data-pane="log"><div class="log-actions"><button id="clear" type="button">Clear</button></div><ol id="log" class="log"></ol></div>
+      <div class="pane" data-pane="tools" hidden><div id="tools"><p class="muted">No page tools registered (usePageTool).</p></div></div>
+      <div class="pane" data-pane="state" hidden><div id="urlstate"><p class="muted">No URL state keys registered (useUrlState).</p></div></div>
+      <div class="pane" data-pane="info" hidden><div id="info"></div></div>
+    </aside>
+  </main>
+  <script type="module" src="/host/host.js"></script>
+</body>
+</html>

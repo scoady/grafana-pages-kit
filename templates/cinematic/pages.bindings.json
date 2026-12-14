@@ -1,0 +1,12 @@
+{
+  "profile": {
+    "title": "CPU profile (flame graph)",
+    "datasourceUid": "<pyroscope-datasource-uid>",
+    "query": {
+      "queryType": "profile",
+      "profileTypeId": "process_cpu:cpu:nanoseconds:cpu:nanoseconds",
+      "labelSelector": "{service_name=\"${service}\"}",
+      "groupBy": []
+    }
+  }
+}

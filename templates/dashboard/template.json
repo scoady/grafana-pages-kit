@@ -1,0 +1,5 @@
+{
+  "name": "dashboard",
+  "summary": "KPI tiles, trend sparklines, a service picker and an Assistant summary. Start here for a dashboard-style page.",
+  "bindings": ["requestRate", "errorRate", "latencyP95", "byService"]
+}

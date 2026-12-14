@@ -1,0 +1,46 @@
+# Allowlist: ignore everything, then opt in to what belongs in the repo.
+*
+!*/
+!.gitignore
+!.gitattributes
+!.env.example
+!README.md
+!CLAUDE.md
+!AGENTS.md
+!gpages
+!gpages.cmd
+
+# Tooling
+!tools/**
+
+# Templates, skills, vendored Grafana skills, docs
+!templates/**
+!skills/**
+!vendor/**
+!docs/**
+!pages/.gitkeep
+
+# scaffold/ is Grafana's SDK source, exported from your own stack by `gpages scaffold`. Not republished here.
+
+# Pages: source, bindings, design, fixtures, title
+!pages/*/src/**
+!pages/*/fixtures/**
+!pages/*/pages.bindings.json
+!pages/*/pages.design.json
+!pages/*/page.json
+!pages/*/README.md
+
+# Never commit: secrets, per-machine installs, generated workspace and build output
+.env
+.env.*
+!.env.example
+.npmrc
+node_modules/
+.local/
+dist/
+/package.json
+/pnpm-lock.yaml
+/pnpm-workspace.yaml
+pages/*/.binary.json
+**/*.page.json
+**/._*

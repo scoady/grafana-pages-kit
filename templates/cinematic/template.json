@@ -1,0 +1,5 @@
+{
+  "name": "cinematic",
+  "summary": "A profile plays as an 8-shot film: a live sunburst of a flame graph, camera moves, narration, and an Assistant explanation per shot. Start here for a cinematic page.",
+  "bindings": ["profile"]
+}
